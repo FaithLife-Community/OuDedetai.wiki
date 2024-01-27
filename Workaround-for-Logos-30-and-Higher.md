@@ -1,4 +1,4 @@
-FaithLife released an update to Logos, version 30+. This new version uses some new Windows software in the background that we need to find and add to the script and/or snap.
+FaithLife released an update to Logos, version 30+. This new version uses some new Windows software in the background that we need to find and add to the script and/or snap. Because of this, Logos will report that the user is running an outdated version of Windows if the software cannot be found.
 
 We have some of the fixes in place but they are not ready for release.
 

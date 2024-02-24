@@ -8,6 +8,16 @@ https://github.com/FaithLife-Community/LogosLinuxInstaller/releases
 
 The program includes a self-update utility so that after you download it once, you can keep it up-to-date without having to return to GitHub.
 
+When you download the program, you need to make it executable. This can be done on the CLI as follows.
+
+```
+chmod 700 ~/Downloads/LogosLinuxInstaller.py
+```
+
+Alternatively you can do this through your desktop's GUI, usually by right clicking the downloaded binary and then enabling the executable bit. On KDE Plasma, you find this in the `Permissions` tab.
+
+![image](https://github.com/FaithLife-Community/LogosLinuxInstaller/assets/16613290/5a4141d1-998a-4d1c-8740-155d6370b9af)
+
 ## CLI
 
 The CLI can initiate an install by executing the script as follows:
@@ -87,3 +97,43 @@ Once done, the TUI will return to the control panel menu. You will now have a bu
 The installer will place shortcuts on your system, one for launching Logos and one for launching the control panel. You can also launch Logos from the control panel by choosing `Run Logos`.
 
 ## GUI
+
+You can run the GUI version of the program either by double-clicking it or by running the following in the CLI:
+
+```
+DIALOG=tk ./LogosLinuxInstaller
+```
+
+When you run the program and do not have an existing install, you will see something like the following in the control panel.
+
+![image](https://github.com/FaithLife-Community/LogosLinuxInstaller/assets/16613290/018e1b1a-1c41-4fb0-adcb-081d65b2345e)
+
+Click the `Install` button.
+
+When you do, a new panel will appear: this is the installer panel.
+
+![image](https://github.com/FaithLife-Community/LogosLinuxInstaller/assets/16613290/28943a1a-c3d5-441c-b487-664fdc80fd16)
+
+The installer panel requires selecting numerous fields. Fill in each field.
+
+![image](https://github.com/FaithLife-Community/LogosLinuxInstaller/assets/16613290/19d568ae-1c9f-4a38-aa55-84d765ac9ba1)
+
+Before you can choose the release, you will need to hit the `Get Release List` button.
+
+Once you select a release, hit the `Get EXE List` button.
+
+Once you are satisfied with your selections, click the `Install` button.
+
+Once you hit the install button, you will see the Status Bar begin reporting the program's ongoing work. Various things will be done in the background, such as installing needed Microsoft fonts, Windows library files, setting necessary registry files, setting font smoothing, and setting the renderer.
+
+After this, the script will download the Logos Bible Software executable and then it will begin the Logos installation by executing the MSI file. You should now see the following window.
+
+![image](https://github.com/FaithLife-Community/LogosLinuxInstaller/assets/16613290/ea6eb1bb-9ff4-4396-ad74-5887ef59e64d)
+
+Proceed with your Logos Bible Software installation as normal.
+
+Once done, the GUI will return to the control panel menu. You will now have a bunch of new options available to you.
+
+![image](https://github.com/FaithLife-Community/LogosLinuxInstaller/assets/16613290/9992663d-efa7-45d3-87d6-caef7bd511b4)
+
+The installer will place shortcuts on your system, one for launching Logos and one for launching the control panel. You can also launch Logos from the control panel by choosing `Run Logos`.

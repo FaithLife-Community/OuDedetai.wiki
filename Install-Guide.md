@@ -2,6 +2,12 @@
 
 The Logos Linux Installer program can be used to install and maintain a Logos Bible Software installation on a Linux distribution. The installer has three different interfaces: a Command Line Interface (CLI), a Text User Interface (TUI), and a Graphical User Interface (GUI). This page is provided as a walk-through for getting Logos Bible Software up and running.
 
+First you will need to download the program. You can find releases on the following page.
+
+https://github.com/FaithLife-Community/LogosLinuxInstaller/releases
+
+The program includes a self-update utility so that after you download it once, you can keep it up-to-date without having to return to GitHub.
+
 ## CLI
 
 The CLI can initiate an install by executing the script as follows:

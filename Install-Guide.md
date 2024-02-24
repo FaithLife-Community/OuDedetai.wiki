@@ -62,4 +62,22 @@ The program will attempt to reuse anything it downloads to save on data usage.
 
 Once you have navigated these menus, the program will begin working in the background. You will be presented with one more menu.
 
+![image](https://github.com/FaithLife-Community/LogosLinuxInstaller/assets/16613290/4ebf8552-a5bb-4795-bbb1-6b215cc69ec7)
+
+Now you must choose the source of winetricks. Winetricks is a helper script for easily maintaining Wine and modifying the Wine bottle. A Wine bottle is the name for referring to a Wine installation created from the Wine binary. If your local winetricks will suffice, the script will indicate you can use it, as the screenshot above.
+
+Now the script will begin doing more configuration of the Wine bottle. Besides checking your distribution's dependencies, this is the longest part of the install. Here the program will begin installing needed Microsoft fonts, Windows library files, setting necessary registry files, setting font smoothing, and setting the renderer.
+
+After this, the script will download the Logos Bible Software executable and then it will begin the Logos installation by executing the MSI file. You should now see the following window.
+
+![image](https://github.com/FaithLife-Community/LogosLinuxInstaller/assets/16613290/ea6eb1bb-9ff4-4396-ad74-5887ef59e64d)
+
+Proceed with your Logos Bible Software installation as normal.
+
+Once done, the TUI will return to the control panel menu. You will now have a bunch of new options available to you.
+
+![image](https://github.com/FaithLife-Community/LogosLinuxInstaller/assets/16613290/f4eb8b33-a8aa-4b0c-b182-c68d5714aacc)
+
+The installer will place shortcuts on your system, one for launching Logos and one for launching the control panel. You can also launch Logos from the control panel by choosing `Run Logos`.
+
 ## GUI

@@ -1,1 +1,1 @@
-Welcome to the LogosLinuxInstaller wiki!
+Welcome to the Ou Dedatai wiki!

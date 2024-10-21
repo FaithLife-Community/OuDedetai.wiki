@@ -7,7 +7,7 @@ NOTE: The following section is WIP.
 ### Install Dependencies
 
 ```
-sudo apt install coreutils patch lsof wget findutils sed grep gawk winbind cabextract x11-apps bc binutils
+sudo apt install coreutils patch lsof wget findutils sed grep gawk winbind cabextract x11-apps binutils
 ```
 
 If using wine from a repo, you must install wine staging. Run:
@@ -35,7 +35,7 @@ sudo apt install fuse3
 ### Install Dependencies
 
 ```
-sudo pacman -S patch lsof wget sed grep gawk cabextract samba bc
+sudo pacman -S patch lsof wget sed grep gawk cabextract samba
 ```
 
 If using wine from a repo, run:
@@ -49,7 +49,7 @@ sudo pacman -S wine
 #### Install Dependencies
 
 ```
-sudo pamac install patch lsof wget sed grep gawk cabextract samba bc 
+sudo pamac install patch lsof wget sed grep gawk cabextract samba 
 ```
 
 If using wine from a repo, run:
@@ -76,7 +76,7 @@ The steam deck has a locked down filesystem. There are some missing dependencies
 6. Get package lists: `sudo pacman -Fy`
 7. Fix locale issues `sudo pacman -Syu glibc`
 8. then `sudo locale-gen` 
-9. Install dependencies: `sudo pacman -S samba winbind cabextract appmenu-gtk-module patch bc lib32-libjpeg-turbo`
+9. Install dependencies: `sudo pacman -S samba winbind cabextract appmenu-gtk-module patch lib32-libjpeg-turbo`
 
 Packages you install may be overwritten by the next Steam OS update, but you can easily reinstall them if that happens.
 
@@ -87,7 +87,7 @@ After these steps you can go ahead and run the your install script.
 ### Install Dependencies
 
 ```
-sudo dnf install patch mod_auth_ntlm_winbind samba-winbind cabextract bc samba-winbind-clients
+sudo dnf install patch mod_auth_ntlm_winbind samba-winbind cabextract samba-winbind-clients
 ```
 
 If using wine from a repo, run:
@@ -102,29 +102,7 @@ If using the AppImage, run:
 sudo dnf install fuse3
 ```
 
-### CentOS
-
-### Install Dependencies
-
-```
-sudo yum install patch mod_auth_ntlm_winbind samba-winbind cabextract bc 
-```
-
-If using wine from a repo, run:
-
-```
-sudo yum install winehq-staging
-```
-
-If using the AppImage, run:
-
-```
-sudo yum install fuse3
-```
-
 ## OpenSuse
-
-TODO
 
 ```
 sudo zypper install fuse patch wget sed grep gawk cabextract 7zip samba curl

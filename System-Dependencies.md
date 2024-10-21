@@ -127,7 +127,7 @@ sudo yum install fuse3
 TODO
 
 ```
-sudo zypper install …
+sudo zypper install fuse patch wget sed grep gawk cabextract 7zip samba curl
 ```
 
 ## Alpine

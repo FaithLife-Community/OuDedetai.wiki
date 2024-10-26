@@ -110,7 +110,13 @@ sudo zypper install fuse patch wget sed grep gawk cabextract 7zip samba curl
 
 ## Alpine
 
-The installer currently cannot run this itself. You will have to run a few commands in the CLI and then run Ou Dedetai with the `-K` flag.
+The installer currently cannot run this itself. You will need to install the following software.
+
+```
+sudo apk add bash bash-completion gcompat fuse-common fuse3 patch wget sed grep gawk cabextract 7zip samba curl
+```
+
+You will have to run a few commands in the CLI and then run Ou Dedetai with the `-K` flag.
 
 ```
 sudo modprobe fuse
@@ -121,11 +127,9 @@ sudo adduser $YOURUSERNAME fuse
 sudo rc-service fuse restart
 ```
 
-Furthermore, AppImages are currently not working for an unknown reason.
+Then you must log out and log back in again. These commands are supposed to add AppImage support, but for some reason AppImages continue to refuse to mount for some reason.
 
-```
-sudo apk add bash bash-completion gcompat fuse-common fuse3 patch wget sed grep gawk cabextract 7zip samba curl
-```
+Unless this can be resolved, you will need to install the wine-dev package or else build wine-devel or wine-staging from source.
 
 ## BSD
 

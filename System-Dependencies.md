@@ -150,7 +150,7 @@ sudo pkg install wget gsed gnugrep gawk cabextract 7-zip samba416 curl
 Until we can build it in GitHub, you will have to run from source or pip. Once you activate the Python virtual environment (see [CONTRIBUTING](https://github.com/FaithLife-Community/LogosLinuxInstaller/blob/main/CONTRIBUTING.md)), you will then need to install some Python modules.
 
 ```
-pip install psutil packaging distro requests
+pip install tk psutil packaging distro requests
 ```
 
 If Wine is <9.10, you will need to install Wine-Devel ≥9.10 through `ports`. Additionally, BSD cannot run AppImages (yet). Until https://github.com/AppImage/AppImageKit/issues/98 is fixed, you will be unable to use the program's AppImage installer.

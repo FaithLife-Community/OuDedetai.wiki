@@ -110,10 +110,21 @@ sudo zypper install fuse patch wget sed grep gawk cabextract 7zip samba curl
 
 ## Alpine
 
-TODO
+The installer currently cannot run this itself. You will have to run a few commands in the CLI and then run Ou Dedetai with the `-K` flag.
 
 ```
-sudo apk add …
+sudo modprobe fuse
+sudo rc-update add fuse boot
+sudo sed -i 's/#user_allow_other/user_allow_other/g' /etc/fuse.conf
+sudo addgroup fuse
+sudo adduser $YOURUSERNAME fuse
+sudo rc-service fuse restart
+```
+
+Furthermore, AppImages are currently not working for an unknown reason.
+
+```
+sudo apk add bash bash-completion gcompat fuse-common fuse3 patch wget sed grep gawk cabextract 7zip samba curl
 ```
 
 ## BSD

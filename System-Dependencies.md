@@ -126,6 +126,8 @@ sudo pkg install -g 'GhostBSD*-dev'
 
 Once installed, run `./scripts/ensure-python.sh` and it (might) build.
 
+Until we can build it in GitHub, you will have to run from source or pip.
+
 ```
 sudo pkg install wget gsed gnugrep gawk cabextract 7-zip samba416 curl
 ```

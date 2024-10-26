@@ -147,6 +147,8 @@ You will also need to install the following packages.
 sudo pkg install wget gsed gnugrep gawk cabextract 7-zip samba416 curl
 ```
 
+Then switch your terminal to `bash`.
+
 Until we can build it in GitHub, you will have to run from source or pip. Once you activate the Python virtual environment (see [CONTRIBUTING](https://github.com/FaithLife-Community/LogosLinuxInstaller/blob/main/CONTRIBUTING.md)), you will then need to install some Python modules.
 
 ```

@@ -118,7 +118,13 @@ sudo apk add …
 
 ## BSD
 
-You will need to install Python 3.12, which as of 20241026, was unavailable in GhostBSD.
+You will need to install Python 3.12, which as of 20241026, was unavailable in GhostBSD. You can build this using our ensure-python script, but will need to install the dev tools.
+
+```
+sudo pkg install -g 'GhostBSD*-dev'
+```
+
+Once installed, run `./scripts/ensure-python.sh` and it (might) build.
 
 ```
 sudo pkg install wget gsed gnugrep gawk cabextract 7-zip samba416 curl

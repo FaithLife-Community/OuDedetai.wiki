@@ -139,15 +139,17 @@ You will need to install Python 3.12, which as of 20241026, was unavailable in G
 sudo pkg install -g 'GhostBSD*-dev'
 ```
 
-Once installed, run `./scripts/ensure-python.sh` and it (might) build.
+Once installed, run `./scripts/ensure-python.sh` to build it.
 
-Until we can build it in GitHub, you will have to run from source or pip.
+You will also need to install the following packages.
 
 ```
 sudo pkg install wget gsed gnugrep gawk cabextract 7-zip samba416 curl
 ```
 
-If Wine is less 9.10, you will need to install Wine-Devel 9.10+ through `ports`. Additionally, BSD cannot run AppImages (yet). Until https://github.com/AppImage/AppImageKit/issues/98 is fixed, you will be unable to use the program's AppImage installer.
+Until we can build it in GitHub, you will have to run from source or pip.
+
+If Wine is <9.10, you will need to install Wine-Devel ≥9.10 through `ports`. Additionally, BSD cannot run AppImages (yet). Until https://github.com/AppImage/AppImageKit/issues/98 is fixed, you will be unable to use the program's AppImage installer.
 
 ## ChromeOS
 

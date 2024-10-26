@@ -118,11 +118,13 @@ sudo apk add …
 
 ## BSD
 
-TODO. 
+You will need to install Python 3.12, which as of 20241026, was unavailable in GhostBSD.
 
 ```
-doas pkg install …
+sudo pkg install wget gsed gnugrep gawk cabextract 7-zip samba416 curl
 ```
+
+If Wine is less 9.10, you will need to install Wine-Devel 9.10+ through `ports`. Additionally, BSD cannot run AppImages (yet). Until https://github.com/AppImage/AppImageKit/issues/98 is fixed, you will be unable to use the program's AppImage installer.
 
 ## ChromeOS
 

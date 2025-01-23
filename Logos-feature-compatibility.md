@@ -1,8 +1,7 @@
 Feature | compatibility
 :-- | :-:
-Atlas: open | +
 Atlas: zoom & pan | +
-Bible: open (w/ interlinear) | +
+Bible: open w/ interlinear | +
 Bible: synchronized scrolling | +
 Bible: word study, Greek: open | +
 Commentary: open | +
@@ -13,8 +12,7 @@ Library: open | +
 Media: audio playback | -
 Media: video playback | -
 Menu: open | +/- (works for some in wine 10+)
-Notes: open | +
-Notes: create | +
+Notes: create new | +
 Passage guide: open | +
 Print/Export: export to RTF | +
 Print/Export: print | -

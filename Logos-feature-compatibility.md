@@ -1,22 +1,23 @@
 Feature | compatibility
 :-- | :-:
-opening atlas | +
-opening bible (w/ interlinear) | +
-open reading plan | +
-open layout | +
-open bible word study - Greek | +
-open sermon builder | +
-open library | +
-open text compare | +
-open passage guide | +
-open custom guide | +
-open commentary | +
-open lexicon | +
-open notes | +
-search for "Person:Jesus" | +
-updating resources | +
-reliable menu-opening | +/- (works for some in wine 10+)
-video playback | -
-audio playback | -
-speech synthesis | -
-printing | -
+Atlas: open | +
+Bible: open (w/ interlinear) | +
+Bible: synchronized scrolling | +
+Bible word study - Greek: open | +
+Commentary: open | +
+Custom guide: open | +
+Layout: open | +
+Lexicon: open | +
+Library: open | +
+Media: audio playback | -
+Media: video playback | -
+Menu: open | +/- (works for some in wine 10+)
+Notes: open | +
+Passage guide: open | +
+Printing | -
+Reading plan: open | +
+Resources: update | +
+Search: "Person:Jesus" | +
+Sermon builder: open | +
+Text compare: open  | +
+Text-to-speech: playback | -

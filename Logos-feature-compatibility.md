@@ -4,8 +4,8 @@ Installation: run MSI installer | + | oudedetai; wine; ICU files
 Backup/restore data | + | oudedetai
 Atlas: zoom & pan | + | rendering?
 Bible: open w/ interlinear | + | fonts; rendering
-Bible: open <Arabic translation> ||
-Bible: open <French translation> ||
+Bible: open [pick an Arabic translation] ||
+Bible: open [Louis Segond (French)] ||
 Bible: synchronized scrolling | + |
 Bible: word study, "open" | + | ICU files
 Bible: word study, <pick a Greek word> | |
@@ -31,4 +31,4 @@ Search: "Person:Jesus" | + |
 Sermon builder: open | + |
 Text compare: open  | + |
 Text-to-speech: playback | - | media playback
-Tools: <all>: open ||
+Tools: [all]: open ||

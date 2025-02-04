@@ -4,13 +4,13 @@ Installation: run MSI installer | + | oudedetai; wine; ICU files
 Backup/restore data | + | oudedetai
 Atlas: zoom & pan | + | rendering?
 Bible: open w/ interlinear | + | fonts; rendering
-Bible: open "ERV: Arabic Bible" | + |
-Bible: open "Louis Segond" (French) | + |
+Bible: open "ERV: Arabic Bible" | + | fonts
+Bible: open "Louis Segond" (French) | + | fonts
 Bible: synchronized scrolling | + |
 Bible: word study, "open" | + | ICU files
-Bible: word study, λόγος (logos) | + |
-Bible: word study, אֱלֹהִים (god) | + |
-Commentary: open | + |
+Bible: word study, λόγος (logos) | + | fonts
+Bible: word study, אֱלֹהִים (god) | + | fonts
+Commentary: open | + | [redundant?]
 Custom guide: open | + |
 Layout: open | + | rendering?
 Lexicon: open | + |

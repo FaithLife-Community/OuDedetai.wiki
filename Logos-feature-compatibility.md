@@ -4,12 +4,12 @@ Installation: run MSI installer | + | oudedetai; wine; ICU files
 Backup/restore data | + | oudedetai
 Atlas: zoom & pan | + | rendering?
 Bible: open w/ interlinear | + | fonts; rendering
-Bible: open "ERV: Arabic Bible" ||
-Bible: open "Louis Segond" (French) ||
+Bible: open "ERV: Arabic Bible" | + |
+Bible: open "Louis Segond" (French) | + |
 Bible: synchronized scrolling | + |
 Bible: word study, "open" | + | ICU files
-Bible: word study, <pick a Greek word> | |
-Bible: word study, <pick a Hebrew word> | |
+Bible: word study, λόγος (logos) | + |
+Bible: word study, אֱלֹהִים (god) | + |
 Commentary: open | + |
 Custom guide: open | + |
 Layout: open | + | rendering?
@@ -20,7 +20,7 @@ Media: video playback | - | media playback
 Menu: open | +/- (works for some in wine 10+) |
 Notes: create & sync | + | hardware: file system; hardware: network
 Passage guide: open | + |
-Personal book: create & sync | | hardware: file system read
+Personal book: create & sync | + | hardware: file system read
 Print/Export: export to RTF | + | hardware: file system write
 Print/Export: print | - | hardware: printing
 Reading plan: open | + |

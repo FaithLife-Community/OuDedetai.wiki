@@ -23,7 +23,7 @@ Alternatively you can do this through your desktop's GUI, usually by right click
 The CLI can initiate an install by executing the script as follows:
 
 ```
-./LogosLinuxInstaller --install-app
+./oudedetai --install-app
 ```
 
 For all other intents and purposes, the program will operate as if it were the TUI from here out. The TUI and the CLI differ in that the TUI presents a persistent interface. When an option is run from the TUI, the user will be returned to the TUI menu system. The CLI executes a command and then returns the user to their CLI.
@@ -35,7 +35,7 @@ For this reason, installing the app is best done through the TUI or the GUI. The
 You can launch the TUI by executing the program from a CLI:
 
 ```
-./LogosLinuxInstaller
+./oudedetai
 ```
 
 On running the program, you will be presented with a basic menu.
@@ -98,10 +98,10 @@ The installer will place shortcuts on your system, one for launching Logos and o
 
 ## GUI
 
-You can run the GUI version of the program either by double-clicking it or by running the following in the CLI:
+You can run the GUI version of the program either by double-clicking the downloaded binary (again, named `oudedetai`) or by running the following in the CLI:
 
 ```
-DIALOG=tk ./LogosLinuxInstaller
+DIALOG=tk ./oudedetai
 ```
 
 When you run the program and do not have an existing install, you will see something like the following in the control panel.

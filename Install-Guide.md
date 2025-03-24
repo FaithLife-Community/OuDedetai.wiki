@@ -11,7 +11,7 @@ The program includes a self-update utility so that after you download it once, y
 When you download the program, you need to make it executable. This can be done on the CLI as follows.
 
 ```
-chmod 700 ~/Downloads/LogosLinuxInstaller.py
+chmod 700 ~/Downloads/oudedetai
 ```
 
 Alternatively you can do this through your desktop's GUI, usually by right clicking the downloaded binary and then enabling the executable bit. On KDE Plasma, you find this in the `Permissions` tab.

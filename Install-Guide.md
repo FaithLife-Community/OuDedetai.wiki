@@ -1,5 +1,7 @@
 # Install Guide
 
+[OUTDATED] This install guide is still mostly accurate, but we now have additional options since the pictures were created that make the install process even smoother.
+
 Ou Dedatai can be used to install and maintain a Logos Bible Software installation on platforms that use Wine. The installer has three different interfaces: a Command Line Interface (CLI), a Text User Interface (TUI), and a Graphical User Interface (GUI). This page is provided as a walk-through for getting Logos Bible Software up and running.
 
 First you will need to download the program. You can find releases on the following page.

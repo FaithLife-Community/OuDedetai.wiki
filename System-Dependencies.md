@@ -2,6 +2,43 @@ If you want to install your distro's dependencies outside of the script, please 
 
 NOTE: The following section is WIP.
 
+## The Ou Dedetai window (4.0 and newer)
+
+From 4.0, Ou Dedetai's window uses Qt. Most desktops already have the libraries it needs (it ran without extra packages on Kubuntu, Ubuntu GNOME, Bazzite and the Steam Deck). Only if the window doesn't open, install these:
+
+Debian and Ubuntu:
+
+```
+sudo apt install libegl1 libgl1 libopengl0 libxkbcommon-x11-0 libxcb-cursor0 libxcb-icccm4 \
+  libxcb-image0 libxcb-keysyms1 libxcb-render-util0 libxcb-shape0 libxcb-xinerama0
+```
+
+Fedora (RPM):
+
+```
+sudo dnf install libglvnd-egl libglvnd-opengl mesa-libGL libxkbcommon-x11 xcb-util-cursor \
+  xcb-util-wm xcb-util-image xcb-util-keysyms xcb-util-renderutil
+```
+
+Arch and Manjaro:
+
+```
+sudo pacman -S --needed libglvnd libxkbcommon-x11 xcb-util-cursor xcb-util-wm xcb-util-image \
+  xcb-util-keysyms xcb-util-renderutil
+```
+
+openSUSE:
+
+```
+sudo zypper install libEGL1 libOpenGL0 libGL1 libxkbcommon-x11-0 libxcb-cursor0 libxcb-icccm4 \
+  libxcb-image0 libxcb-keysyms1 libxcb-render-util0 libxcb-shape0 libxcb-xinerama0
+```
+
+The ARM build (`oudedetai-arm`) needs glibc 2.39 or newer (e.g. Ubuntu 24.04, Debian 13); the x86_64 build runs on glibc 2.35 and newer (e.g. Ubuntu 22.04).
+
+From 4.0, installing Logos doesn't install the packages below: the Wine build brings what it needs. They're still useful for winetricks (Ou Dedetai offers its tools when you open winetricks) and for Wine from your distro's repositories; **Install dependencies** in Troubleshooting, or `--install-dependencies`, installs them.
+
+
 ## Debian and Ubuntu
 
 ### Install Dependencies
